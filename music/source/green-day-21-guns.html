@@ -8,14 +8,14 @@
     <style>
         body {
             width: 100%;
-            margin: 7mm;
+            margin: 2%;
             padding: 0;
 
             color: #000000;
             background: #ffffff;
 
             font-family: "Courier New", monospace;
-
+            position: relative;
         }
 
         h1 {
@@ -46,7 +46,7 @@
 
         .columns {
             display: flex;
-            gap: 4mm;
+            gap: 2%;
         }
 
         .column {
@@ -65,13 +65,30 @@
             color: #000000;
 
             white-space: pre;
+
             /* overflow-wrap: break-word; */
+
+
+        }
+
+        /* Floating image: absolutely positioned, does not affect layout */
+        .floating-img {
+            position: absolute;
+            top: 85%;
+            /* adjust as needed */
+            left: 0;
+            /* adjust as needed */
+            width: 45%;
+            /* adjust size as needed */
+            height: auto;
+            /* z-index: 10; */
+            /* optional: border or shadow for visibility */
         }
     </style>
 </head>
 
 <body>
-
+    <img src="green-day-21-guns-vl-part.jpg" alt="Violino" class="floating-img">
     <h1>21 Guns (Green Day)</h1>
 
     <div class="columns">
@@ -207,5 +224,6 @@ You and I
     </div>
 
 </body>
+</div>
 
 </html>
