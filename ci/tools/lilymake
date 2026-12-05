@@ -1,0 +1,12 @@
+LILYPOND_FILE="${1}"
+
+clear
+echo --------------------------------------------------
+echo "Processing ${LILYPOND_FILE}"
+echo --------------------------------------------------
+echo ""
+echo "Format"
+ly reformat -i "${LILYPOND_FILE}"
+echo ""
+echo "Create PDF"
+lilypond -o /created "${LILYPOND_FILE}"
