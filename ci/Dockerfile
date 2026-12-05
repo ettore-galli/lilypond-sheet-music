@@ -2,14 +2,9 @@ FROM --platform=linux/amd64 ubuntu
 
 # ---------- BASE ----------
 
-ENV VERSION=2.24.2
+
 RUN apt-get update && \  
-    apt-get install -y sudo wget 
-RUN wget "https://gitlab.com/lilypond/lilypond/-/releases/v${VERSION}/downloads/lilypond-${VERSION}-linux-x86_64.tar.gz" && \
-    tar -xzf lilypond-${VERSION}-linux-x86_64.tar.gz && \
-    mv lilypond-${VERSION} /opt/lilypond && \
-    ln -s /opt/lilypond/bin/lilypond /usr/local/bin/lilypond && \
-    rm lilypond-${VERSION}-linux-x86_64.tar.gz
+    apt-get install -y sudo curl ca-certificates lilypond
 
 ENV HOME=/var/lilypond
 
