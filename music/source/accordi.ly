@@ -78,7 +78,7 @@
     <d'-0 a'-0 fis''-1>1^\markup "D"
     <e'-1 cis''-2 a''-3>1^\markup "A"
     <e'-1 b'-1 gis''-2>1^\markup "E"
-    <b'-2 fis''-2 dis''-3>1^\markup "B"
+    <b-2 fis'-2 dis'-3>1^\markup "B"
     \break 
 
     <fis'-2 cis''-2 ais''-3>1^\markup "F#"
